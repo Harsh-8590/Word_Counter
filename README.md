@@ -30,7 +30,7 @@ A simple Python program that finds the most frequently used words in a paragraph
 ## How to Run
 
 ```
-git clone https://github.com/YOUR-USERNAME/word-counter.git
+https://github.com/Harsh-8590/Word_Counter.git
 cd word-counter
 python word_counter.py
 ```
