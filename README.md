@@ -1,6 +1,6 @@
 # Word Counter
 
-A simple Python program that finds the most frequently used words in a paragraph.
+A Python program that finds the most frequently used words in a paragraph.
 
 ## Features
 
@@ -30,9 +30,9 @@ A simple Python program that finds the most frequently used words in a paragraph
 ## How to Run
 
 ```
-https://github.com/Harsh-8590/Word_Counter.git
-cd word-counter
-python word_counter.py
+git clone https://github.com/Harsh-8590/Word_Counter.git
+cd Word_Counter
+python main.py
 ```
 
 ## Example
@@ -57,8 +57,9 @@ red : 1
 ## Project Structure
 
 ```
-word-counter/
+Word_Counter/
 ├── main.py
+└── README.md
 ```
 
 ## Future Improvements
